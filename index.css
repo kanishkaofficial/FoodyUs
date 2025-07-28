@@ -1,0 +1,85 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+}
+.logo{
+    width: 70px;
+    padding-left: 30px;
+}
+.nav_items > ul{
+    display: flex;
+    list-style-type: none;
+    padding: 0px 20px ;
+}
+.nav_items > ul > li{
+    font-size: 24px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.body{
+    padding: 10px 10px 10px 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+.Rest-Container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.res-card{
+    width: 200px;
+    padding: 5px;
+    margin: 5px;
+}
+.res-card:hover{
+    cursor: pointer;
+    border: 1px solid black;
+}
+
+.filter{
+    display: flex;
+}
+
+.filter-btn{
+    border-radius: 20px;
+    font-weight: bold;
+    padding: 10px 10px;
+    cursor: pointer;
+}
+
+.search{
+    text-align: right;
+    display: inline-block;
+}
+.search-box{
+    font-weight: bold;
+    border: 1px solid black;
+    width: 80px;
+    cursor: pointer;
+}
+
+.res_logo{
+   height: 150px; 
+   width: 100%; 
+}
+
+.res_logo > h3,h4 {
+    margin: 1px 0;
+}
+.res_logo > h4 {
+    margin: 4px 0;
+}
+.shimmer-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.shimmer-card{
+    width: 200px;
+    padding: 5px;
+    height: 200px;
+    margin: 5px;
+    background-color: #f0f0f0;
+}
+
+
