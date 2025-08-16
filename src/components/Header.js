@@ -1,9 +1,13 @@
 import { useState } from "react";
 import { LOGO_URL } from "../utils/constants";
+import { useState, useEffect } from "react";
 //HEADER
 const Header = () =>{
     const [btnNameReact, setBtnReact] = useState("Login");
-
+    
+    useEffect(() =>{
+        console.log("useEffect called")
+    }, []);
     return (
         <div className="header">
           <div className="logo_container">
